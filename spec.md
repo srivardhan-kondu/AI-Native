@@ -1,0 +1,1 @@
+step-01 : Build the modern style scientific calculator with html, css and js, single html file as output, i need perfect UI/UX and responsive design.dont use node and other dependencies.
